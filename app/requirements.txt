@@ -2,7 +2,7 @@
 # gate (pip-audit and Trivy) scans this file; a known-vulnerable pin here is
 # what the gate was proven against, then cleared by the upgrade below.
 fastapi==0.162.0
-uvicorn==0.54.0
+uvicorn==0.55.0
 httpx==0.28.1
 # Remediated (Phase 3): PyJWT was pinned to 2.3.0, which carried known CVEs
 # including an algorithm-confusion flaw (CVE-2022-29217). pip-audit and Trivy
