@@ -3,7 +3,7 @@
 # what the gate was proven against, then cleared by the upgrade below.
 fastapi==0.162.0
 uvicorn==0.54.0
-httpx==0.28.1
+httpx==0.29.0
 # Remediated (Phase 3): PyJWT was pinned to 2.3.0, which carried known CVEs
 # including an algorithm-confusion flaw (CVE-2022-29217). pip-audit and Trivy
 # flagged it; this upgrade to a patched release clears both scans. See
