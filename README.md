@@ -12,6 +12,7 @@ labs on [Azure](https://github.com/Amitdeb00731/cloud-iam-lab) and AWS.
 An interactive walkthrough: the pipeline end to end, every gate with how it was
 proven, the release-gate logic, and the controls mapped to industry frameworks.
 
+
 ### 🧊 3D workflow scene: https://amitdeb00731.github.io/devsecops-pipeline/pipeline-3d-scene.html
 
 An animated, interactive 3D view of a change travelling through all nine gates, from
@@ -20,6 +21,7 @@ gate to read its control, the planted weakness it was proven against, and its ou
 It is embedded on the live site above and also runs standalone at the link. (GitHub
 does not run scripts inside this README, so the scene only renders on the live site,
 not here.)
+
 
 ## Start here
 
